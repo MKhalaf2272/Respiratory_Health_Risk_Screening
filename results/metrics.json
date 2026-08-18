@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.898,
+  "balanced_accuracy": 0.7036703042093495,
+  "precision": 0.38974358974358975,
+  "recall": 0.4720496894409938,
+  "f1": 0.42696629213483145,
+  "roc_auc": 0.840935189594669,
+  "average_precision": 0.37903825821990234,
+  "best_model": "Tuned Logistic Regression",
+  "best_threshold": 0.7699999999999997,
+  "training_rows": 20000,
+  "test_rows": 4000,
+  "best_params": {
+    "model__C": 0.1
+  }
+}

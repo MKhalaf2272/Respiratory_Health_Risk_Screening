@@ -1,0 +1,21 @@
+# bytecode
+*.pyc
+*.pyo
+__pycache__/
+
+# notebook scratch
+.ipynb_checkpoints/
+
+# environments
+venv/
+env/
+.venv/
+
+# secrets / local config
+.env
+
+# pytest
+.pytest_cache/
+
+# editor
+.vscode/
